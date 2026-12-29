@@ -1,0 +1,89 @@
+Raspberry Pi 5 over Wi-Fi, 256 MiB transfers, 300 small files, 3 runs
+── run 1 ──
+libssh      upload: 256 MiB in 4.19s = 61.1 MiB/s
+russh raw   upload: 256 MiB in 4.57s = 56.0 MiB/s
+russh file  upload: 256 MiB in 4.29s = 59.6 MiB/s
+libssh      download: 256 MiB in 3.42s = 74.9 MiB/s
+russh raw   download: 256 MiB in 3.93s = 65.2 MiB/s
+russh file  download: 256 MiB in 4.05s = 63.2 MiB/s
+── run 2 ──
+libssh      upload: 256 MiB in 5.02s = 51.0 MiB/s
+russh raw   upload: 256 MiB in 4.22s = 60.7 MiB/s
+russh file  upload: 256 MiB in 4.17s = 61.4 MiB/s
+libssh      download: 256 MiB in 3.44s = 74.4 MiB/s
+russh raw   download: 256 MiB in 3.58s = 71.5 MiB/s
+russh file  download: 256 MiB in 4.01s = 63.9 MiB/s
+── run 3 ──
+libssh      upload: 256 MiB in 6.39s = 40.1 MiB/s
+russh raw   upload: 256 MiB in 5.40s = 47.4 MiB/s
+russh file  upload: 256 MiB in 4.12s = 62.1 MiB/s
+libssh      download: 256 MiB in 3.99s = 64.1 MiB/s
+russh raw   download: 256 MiB in 4.22s = 60.7 MiB/s
+russh file  download: 256 MiB in 3.91s = 65.6 MiB/s
+── small files, concurrency 1, run 1 ──
+libssh      small-files write   300 ops in 5.274s = 57 ops/s
+libssh      small-files list    300 entries in 0.056s
+libssh      small-files stat    300 ops in 1.806s = 166 ops/s
+libssh      small-files read    300 ops in 6.091s = 49 ops/s
+libssh      small-files delete  300 ops in 1.920s = 156 ops/s
+russh       small-files write   300 ops in 5.639s = 53 ops/s
+russh       small-files list    302 entries in 0.049s
+russh       small-files stat    300 ops in 1.886s = 159 ops/s
+russh       small-files read    300 ops in 5.717s = 52 ops/s
+russh       small-files delete  300 ops in 1.961s = 153 ops/s
+── small files, concurrency 1, run 2 ──
+libssh      small-files write   300 ops in 5.396s = 56 ops/s
+libssh      small-files list    300 entries in 0.057s
+libssh      small-files stat    300 ops in 1.777s = 169 ops/s
+libssh      small-files read    300 ops in 5.727s = 52 ops/s
+libssh      small-files delete  300 ops in 1.935s = 155 ops/s
+russh       small-files write   300 ops in 5.574s = 54 ops/s
+russh       small-files list    302 entries in 0.056s
+russh       small-files stat    300 ops in 1.754s = 171 ops/s
+russh       small-files read    300 ops in 5.584s = 54 ops/s
+russh       small-files delete  300 ops in 1.884s = 159 ops/s
+── small files, concurrency 1, run 3 ──
+libssh      small-files write   300 ops in 5.295s = 57 ops/s
+libssh      small-files list    300 entries in 0.047s
+libssh      small-files stat    300 ops in 1.855s = 162 ops/s
+libssh      small-files read    300 ops in 5.794s = 52 ops/s
+libssh      small-files delete  300 ops in 1.826s = 164 ops/s
+russh       small-files write   300 ops in 5.465s = 55 ops/s
+russh       small-files list    302 entries in 0.044s
+russh       small-files stat    300 ops in 1.797s = 167 ops/s
+russh       small-files read    300 ops in 5.975s = 50 ops/s
+russh       small-files delete  300 ops in 2.051s = 146 ops/s
+── small files, concurrency 16, run 1 ──
+libssh      small-files write   300 ops in 5.835s = 51 ops/s
+libssh      small-files list    300 entries in 0.056s
+libssh      small-files stat    300 ops in 1.911s = 157 ops/s
+libssh      small-files read    300 ops in 5.756s = 52 ops/s
+libssh      small-files delete  300 ops in 1.806s = 166 ops/s
+russh       small-files write   300 ops in 0.447s = 671 ops/s
+russh       small-files list    302 entries in 0.043s
+russh       small-files stat    300 ops in 0.121s = 2473 ops/s
+russh       small-files read    300 ops in 0.483s = 621 ops/s
+russh       small-files delete  300 ops in 0.128s = 2351 ops/s
+── small files, concurrency 16, run 2 ──
+libssh      small-files write   300 ops in 5.474s = 55 ops/s
+libssh      small-files list    300 entries in 0.050s
+libssh      small-files stat    300 ops in 1.895s = 158 ops/s
+libssh      small-files read    300 ops in 5.873s = 51 ops/s
+libssh      small-files delete  300 ops in 1.955s = 153 ops/s
+russh       small-files write   300 ops in 0.483s = 621 ops/s
+russh       small-files list    302 entries in 0.045s
+russh       small-files stat    300 ops in 0.151s = 1987 ops/s
+russh       small-files read    300 ops in 0.488s = 615 ops/s
+russh       small-files delete  300 ops in 0.142s = 2119 ops/s
+── small files, concurrency 16, run 3 ──
+libssh      small-files write   300 ops in 5.884s = 51 ops/s
+libssh      small-files list    300 entries in 0.061s
+libssh      small-files stat    300 ops in 1.925s = 156 ops/s
+libssh      small-files read    300 ops in 5.725s = 52 ops/s
+libssh      small-files delete  300 ops in 1.812s = 166 ops/s
+russh       small-files write   300 ops in 0.484s = 620 ops/s
+russh       small-files list    302 entries in 0.052s
+russh       small-files stat    300 ops in 0.138s = 2175 ops/s
+russh       small-files read    300 ops in 0.496s = 605 ops/s
+russh       small-files delete  300 ops in 0.149s = 2019 ops/s
+exit 0

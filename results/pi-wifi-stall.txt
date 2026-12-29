@@ -1,0 +1,5 @@
+libssh (timeout 60, SSHadow default)  stall: stat failed after 60.0s: libraryError(code: 0, message: "")
+russh (sftp request timeout 10s, no keepalive)  stall: stat failed after 10.0s: Timeout
+russh (sftp request timeout 10s, no keepalive)  stall: session closed = false
+russh (keepalive 2s x 2, request timeout 120s)  stall: stat failed after 5.8s: sender dropped
+russh (keepalive 2s x 2, request timeout 120s)  stall: session closed = true

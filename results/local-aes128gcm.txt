@@ -1,0 +1,88 @@
+✅ Reusing SSH Server on port 2248 with PID 33831
+── run 1 ──
+libssh      upload: 1024 MiB in 0.99s = 1033.4 MiB/s
+russh raw   upload: 1024 MiB in 1.04s = 982.2 MiB/s
+russh file  upload: 1024 MiB in 1.01s = 1014.4 MiB/s
+libssh      download: 1024 MiB in 1.35s = 755.8 MiB/s
+russh raw   download: 1024 MiB in 0.97s = 1051.8 MiB/s
+russh file  download: 1024 MiB in 1.00s = 1028.9 MiB/s
+── run 2 ──
+libssh      upload: 1024 MiB in 1.01s = 1012.2 MiB/s
+russh raw   upload: 1024 MiB in 0.96s = 1065.8 MiB/s
+russh file  upload: 1024 MiB in 0.99s = 1029.8 MiB/s
+libssh      download: 1024 MiB in 1.43s = 716.1 MiB/s
+russh raw   download: 1024 MiB in 1.00s = 1021.6 MiB/s
+russh file  download: 1024 MiB in 0.99s = 1035.9 MiB/s
+── run 3 ──
+libssh      upload: 1024 MiB in 1.00s = 1019.1 MiB/s
+russh raw   upload: 1024 MiB in 0.97s = 1059.8 MiB/s
+russh file  upload: 1024 MiB in 0.98s = 1041.4 MiB/s
+libssh      download: 1024 MiB in 1.38s = 741.0 MiB/s
+russh raw   download: 1024 MiB in 0.99s = 1037.7 MiB/s
+russh file  download: 1024 MiB in 0.99s = 1031.0 MiB/s
+── small files, concurrency 1, run 1 ──
+libssh  small-files write   1000 ops in 0.224s = 4458 ops/s
+libssh  small-files list    1000 entries in 0.319s
+libssh  small-files stat    1000 ops in 0.078s = 12767 ops/s
+libssh  small-files read    1000 ops in 0.200s = 4992 ops/s
+libssh  small-files delete  1000 ops in 0.120s = 8304 ops/s
+russh   small-files write   1000 ops in 0.242s = 4141 ops/s
+russh   small-files list    1002 entries in 0.351s
+russh   small-files stat    1000 ops in 0.086s = 11567 ops/s
+russh   small-files read    1000 ops in 0.256s = 3911 ops/s
+russh   small-files delete  1000 ops in 0.135s = 7384 ops/s
+── small files, concurrency 1, run 2 ──
+libssh  small-files write   1000 ops in 0.211s = 4741 ops/s
+libssh  small-files list    1000 entries in 0.317s
+libssh  small-files stat    1000 ops in 0.079s = 12666 ops/s
+libssh  small-files read    1000 ops in 0.202s = 4962 ops/s
+libssh  small-files delete  1000 ops in 0.122s = 8188 ops/s
+russh   small-files write   1000 ops in 0.239s = 4191 ops/s
+russh   small-files list    1002 entries in 0.320s
+russh   small-files stat    1000 ops in 0.091s = 11015 ops/s
+russh   small-files read    1000 ops in 0.250s = 3997 ops/s
+russh   small-files delete  1000 ops in 0.131s = 7659 ops/s
+── small files, concurrency 1, run 3 ──
+libssh  small-files write   1000 ops in 0.215s = 4645 ops/s
+libssh  small-files list    1000 entries in 0.289s
+libssh  small-files stat    1000 ops in 0.081s = 12305 ops/s
+libssh  small-files read    1000 ops in 0.201s = 4967 ops/s
+libssh  small-files delete  1000 ops in 0.123s = 8121 ops/s
+russh   small-files write   1000 ops in 0.242s = 4124 ops/s
+russh   small-files list    1002 entries in 0.332s
+russh   small-files stat    1000 ops in 0.088s = 11366 ops/s
+russh   small-files read    1000 ops in 0.256s = 3913 ops/s
+russh   small-files delete  1000 ops in 0.132s = 7566 ops/s
+── small files, concurrency 16, run 1 ──
+libssh  small-files write   1000 ops in 0.245s = 4081 ops/s
+libssh  small-files list    1000 entries in 0.293s
+libssh  small-files stat    1000 ops in 0.080s = 12541 ops/s
+libssh  small-files read    1000 ops in 0.221s = 4534 ops/s
+libssh  small-files delete  1000 ops in 0.122s = 8174 ops/s
+russh   small-files write   1000 ops in 0.091s = 10990 ops/s
+russh   small-files list    1002 entries in 0.361s
+russh   small-files stat    1000 ops in 0.016s = 60614 ops/s
+russh   small-files read    1000 ops in 0.050s = 20159 ops/s
+russh   small-files delete  1000 ops in 0.061s = 16445 ops/s
+── small files, concurrency 16, run 2 ──
+libssh  small-files write   1000 ops in 0.222s = 4496 ops/s
+libssh  small-files list    1000 entries in 0.328s
+libssh  small-files stat    1000 ops in 0.082s = 12253 ops/s
+libssh  small-files read    1000 ops in 0.218s = 4588 ops/s
+libssh  small-files delete  1000 ops in 0.122s = 8221 ops/s
+russh   small-files write   1000 ops in 0.090s = 11093 ops/s
+russh   small-files list    1002 entries in 0.345s
+russh   small-files stat    1000 ops in 0.016s = 60858 ops/s
+russh   small-files read    1000 ops in 0.044s = 22779 ops/s
+russh   small-files delete  1000 ops in 0.057s = 17556 ops/s
+── small files, concurrency 16, run 3 ──
+libssh  small-files write   1000 ops in 0.232s = 4319 ops/s
+libssh  small-files list    1000 entries in 0.338s
+libssh  small-files stat    1000 ops in 0.082s = 12134 ops/s
+libssh  small-files read    1000 ops in 0.221s = 4524 ops/s
+libssh  small-files delete  1000 ops in 0.122s = 8185 ops/s
+russh   small-files write   1000 ops in 0.093s = 10735 ops/s
+russh   small-files list    1002 entries in 0.348s
+russh   small-files stat    1000 ops in 0.015s = 68519 ops/s
+russh   small-files read    1000 ops in 0.041s = 24573 ops/s
+russh   small-files delete  1000 ops in 0.061s = 16414 ops/s

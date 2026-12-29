@@ -1,0 +1,71 @@
+Raspberry Pi 5 over gigabit Ethernet, 256 MiB transfers, 300 4 KiB files, 3 runs, 2026-12-29
+round-trip min/avg/max/stddev = 0.835/0.987/1.085/0.071 ms
+── run 1 ──
+libssh   upload: 256 MiB in 2.33s = 110.1 MiB/s
+russh    upload: 256 MiB in 2.34s = 109.3 MiB/s
+citadel  upload: 256 MiB in 12.40s = 20.6 MiB/s
+libssh   download: 256 MiB in 2.31s = 110.8 MiB/s
+russh    download: 256 MiB in 2.34s = 109.3 MiB/s
+citadel  download: 256 MiB in 5.06s = 50.6 MiB/s
+small files, 16 at a time
+libssh   small-files write   300 ops in 0.592s = 507 ops/s
+libssh   small-files list    300 entries in 0.007s
+libssh   small-files stat    300 ops in 0.198s = 1512 ops/s
+libssh   small-files read    300 ops in 0.698s = 430 ops/s
+libssh   small-files delete  300 ops in 0.200s = 1500 ops/s
+russh    small-files write   300 ops in 0.052s = 5814 ops/s
+russh    small-files list    302 entries in 0.006s
+russh    small-files stat    300 ops in 0.013s = 23772 ops/s
+russh    small-files read    300 ops in 0.042s = 7119 ops/s
+russh    small-files delete  300 ops in 0.011s = 26949 ops/s
+citadel  small-files write   300 ops in 0.042s = 7076 ops/s
+citadel  small-files list    302 entries in 0.006s
+citadel  small-files stat    300 ops in 0.013s = 23376 ops/s
+citadel  small-files read    300 ops in 0.042s = 7216 ops/s
+citadel  small-files delete  300 ops in 0.013s = 23450 ops/s
+── run 2 ──
+libssh   upload: 256 MiB in 2.30s = 111.1 MiB/s
+russh    upload: 256 MiB in 2.36s = 108.7 MiB/s
+citadel  upload: 256 MiB in 12.53s = 20.4 MiB/s
+libssh   download: 256 MiB in 2.31s = 110.8 MiB/s
+russh    download: 256 MiB in 2.34s = 109.4 MiB/s
+citadel  download: 256 MiB in 4.41s = 58.0 MiB/s
+small files, 16 at a time
+libssh   small-files write   300 ops in 0.597s = 503 ops/s
+libssh   small-files list    300 entries in 0.008s
+libssh   small-files stat    300 ops in 0.202s = 1484 ops/s
+libssh   small-files read    300 ops in 0.680s = 441 ops/s
+libssh   small-files delete  300 ops in 0.198s = 1512 ops/s
+russh    small-files write   300 ops in 0.047s = 6354 ops/s
+russh    small-files list    302 entries in 0.006s
+russh    small-files stat    300 ops in 0.011s = 28065 ops/s
+russh    small-files read    300 ops in 0.038s = 7935 ops/s
+russh    small-files delete  300 ops in 0.011s = 27931 ops/s
+citadel  small-files write   300 ops in 0.040s = 7539 ops/s
+citadel  small-files list    302 entries in 0.006s
+citadel  small-files stat    300 ops in 0.012s = 24539 ops/s
+citadel  small-files read    300 ops in 0.041s = 7264 ops/s
+citadel  small-files delete  300 ops in 0.012s = 24430 ops/s
+── run 3 ──
+libssh   upload: 256 MiB in 2.30s = 111.1 MiB/s
+russh    upload: 256 MiB in 2.35s = 108.9 MiB/s
+citadel  upload: 256 MiB in 12.58s = 20.4 MiB/s
+libssh   download: 256 MiB in 2.36s = 108.6 MiB/s
+russh    download: 256 MiB in 2.34s = 109.2 MiB/s
+citadel  download: 256 MiB in 5.24s = 48.8 MiB/s
+small files, 16 at a time
+libssh   small-files write   300 ops in 0.576s = 521 ops/s
+libssh   small-files list    300 entries in 0.008s
+libssh   small-files stat    300 ops in 0.196s = 1528 ops/s
+libssh   small-files read    300 ops in 0.667s = 449 ops/s
+libssh   small-files delete  300 ops in 0.187s = 1600 ops/s
+russh    small-files write   300 ops in 0.043s = 6982 ops/s
+russh    small-files list    302 entries in 0.006s
+russh    small-files stat    300 ops in 0.014s = 21152 ops/s
+russh    small-files read    300 ops in 0.038s = 7852 ops/s
+russh    small-files delete  300 ops in 0.011s = 28260 ops/s
+citadel  small-files write   300 ops in 0.040s = 7514 ops/s
+citadel  small-files list    302 entries in 0.005s
+citadel  small-files stat    300 ops in 0.012s = 24574 ops/s
+citadel  small-files read    300 ops in 0.041s = 7349 ops/s
+citadel  small-files delete  300 ops in 0.013s = 23416 ops/s

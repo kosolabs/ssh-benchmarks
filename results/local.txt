@@ -1,0 +1,130 @@
+✅ Reusing SSH Server on port 2248 with PID 33831
+── run 1 ──
+libssh      upload: 1024 MiB in 1.01s = 1013.4 MiB/s
+russh raw   upload: 1024 MiB in 1.04s = 986.8 MiB/s
+russh file  upload: 1024 MiB in 1.12s = 917.7 MiB/s
+citadel     upload: 1024 MiB in 6.08s = 168.5 MiB/s
+citadel 16  upload: 1024 MiB in 1.53s = 668.6 MiB/s
+libssh      download: 1024 MiB in 1.42s = 722.2 MiB/s
+russh raw   download: 1024 MiB in 1.07s = 956.8 MiB/s
+russh file  download: 1024 MiB in 1.06s = 969.6 MiB/s
+citadel     download: 1024 MiB in 3.31s = 309.3 MiB/s
+citadel 16  download: 1024 MiB in 2.04s = 502.1 MiB/s
+── run 2 ──
+libssh      upload: 1024 MiB in 1.08s = 950.3 MiB/s
+russh raw   upload: 1024 MiB in 1.04s = 983.4 MiB/s
+russh file  upload: 1024 MiB in 1.01s = 1009.9 MiB/s
+citadel     upload: 1024 MiB in 5.45s = 187.7 MiB/s
+citadel 16  upload: 1024 MiB in 1.39s = 734.8 MiB/s
+libssh      download: 1024 MiB in 1.35s = 758.9 MiB/s
+russh raw   download: 1024 MiB in 0.99s = 1036.2 MiB/s
+russh file  download: 1024 MiB in 1.02s = 1007.4 MiB/s
+citadel     download: 1024 MiB in 2.96s = 345.4 MiB/s
+citadel 16  download: 1024 MiB in 1.89s = 541.8 MiB/s
+── run 3 ──
+libssh      upload: 1024 MiB in 1.00s = 1023.9 MiB/s
+russh raw   upload: 1024 MiB in 0.96s = 1062.2 MiB/s
+russh file  upload: 1024 MiB in 1.05s = 975.1 MiB/s
+citadel     upload: 1024 MiB in 5.44s = 188.3 MiB/s
+citadel 16  upload: 1024 MiB in 1.42s = 720.0 MiB/s
+libssh      download: 1024 MiB in 1.36s = 750.9 MiB/s
+russh raw   download: 1024 MiB in 1.00s = 1023.7 MiB/s
+russh file  download: 1024 MiB in 1.02s = 1000.3 MiB/s
+citadel     download: 1024 MiB in 2.97s = 344.3 MiB/s
+citadel 16  download: 1024 MiB in 1.81s = 564.7 MiB/s
+── small files, concurrency 1, run 1 ──
+libssh  small-files write   1000 ops in 0.235s = 4251 ops/s
+libssh  small-files list    1000 entries in 0.389s
+libssh  small-files stat    1000 ops in 0.072s = 13858 ops/s
+libssh  small-files read    1000 ops in 0.214s = 4678 ops/s
+libssh  small-files delete  1000 ops in 0.124s = 8034 ops/s
+russh   small-files write   1000 ops in 0.238s = 4208 ops/s
+russh   small-files list    1002 entries in 0.373s
+russh   small-files stat    1000 ops in 0.085s = 11699 ops/s
+russh   small-files read    1000 ops in 0.253s = 3958 ops/s
+russh   small-files delete  1000 ops in 0.131s = 7659 ops/s
+citadel small-files write   1000 ops in 0.305s = 3275 ops/s
+citadel small-files list    1002 entries in 0.435s
+citadel small-files stat    1000 ops in 0.113s = 8821 ops/s
+citadel small-files read    1000 ops in 0.301s = 3320 ops/s
+citadel small-files delete  1000 ops in 0.151s = 6638 ops/s
+── small files, concurrency 1, run 2 ──
+libssh  small-files write   1000 ops in 0.225s = 4444 ops/s
+libssh  small-files list    1000 entries in 0.397s
+libssh  small-files stat    1000 ops in 0.076s = 13149 ops/s
+libssh  small-files read    1000 ops in 0.218s = 4593 ops/s
+libssh  small-files delete  1000 ops in 0.154s = 6481 ops/s
+russh   small-files write   1000 ops in 0.292s = 3420 ops/s
+russh   small-files list    1002 entries in 0.385s
+russh   small-files stat    1000 ops in 0.088s = 11421 ops/s
+russh   small-files read    1000 ops in 0.243s = 4107 ops/s
+russh   small-files delete  1000 ops in 0.124s = 8076 ops/s
+citadel small-files write   1000 ops in 0.305s = 3280 ops/s
+citadel small-files list    1002 entries in 0.438s
+citadel small-files stat    1000 ops in 0.104s = 9630 ops/s
+citadel small-files read    1000 ops in 0.303s = 3299 ops/s
+citadel small-files delete  1000 ops in 0.152s = 6585 ops/s
+── small files, concurrency 1, run 3 ──
+libssh  small-files write   1000 ops in 0.224s = 4457 ops/s
+libssh  small-files list    1000 entries in 0.448s
+libssh  small-files stat    1000 ops in 0.083s = 12080 ops/s
+libssh  small-files read    1000 ops in 0.211s = 4748 ops/s
+libssh  small-files delete  1000 ops in 0.123s = 8123 ops/s
+russh   small-files write   1000 ops in 0.254s = 3936 ops/s
+russh   small-files list    1002 entries in 0.397s
+russh   small-files stat    1000 ops in 0.086s = 11648 ops/s
+russh   small-files read    1000 ops in 0.248s = 4040 ops/s
+russh   small-files delete  1000 ops in 0.124s = 8063 ops/s
+citadel small-files write   1000 ops in 0.296s = 3383 ops/s
+citadel small-files list    1002 entries in 0.432s
+citadel small-files stat    1000 ops in 0.107s = 9381 ops/s
+citadel small-files read    1000 ops in 0.294s = 3406 ops/s
+citadel small-files delete  1000 ops in 0.156s = 6391 ops/s
+── small files, concurrency 16, run 1 ──
+libssh  small-files write   1000 ops in 0.231s = 4320 ops/s
+libssh  small-files list    1000 entries in 0.360s
+libssh  small-files stat    1000 ops in 0.078s = 12791 ops/s
+libssh  small-files read    1000 ops in 0.209s = 4774 ops/s
+libssh  small-files delete  1000 ops in 0.117s = 8558 ops/s
+russh   small-files write   1000 ops in 0.094s = 10612 ops/s
+russh   small-files list    1002 entries in 0.440s
+russh   small-files stat    1000 ops in 0.015s = 68122 ops/s
+russh   small-files read    1000 ops in 0.049s = 20344 ops/s
+russh   small-files delete  1000 ops in 0.068s = 14763 ops/s
+citadel small-files write   1000 ops in 0.095s = 10538 ops/s
+citadel small-files list    1002 entries in 0.501s
+citadel small-files stat    1000 ops in 0.035s = 28647 ops/s
+citadel small-files read    1000 ops in 0.077s = 12941 ops/s
+citadel small-files delete  1000 ops in 0.062s = 16104 ops/s
+── small files, concurrency 16, run 2 ──
+libssh  small-files write   1000 ops in 0.227s = 4400 ops/s
+libssh  small-files list    1000 entries in 0.290s
+libssh  small-files stat    1000 ops in 0.085s = 11775 ops/s
+libssh  small-files read    1000 ops in 0.218s = 4584 ops/s
+libssh  small-files delete  1000 ops in 0.132s = 7569 ops/s
+russh   small-files write   1000 ops in 0.094s = 10582 ops/s
+russh   small-files list    1002 entries in 0.382s
+russh   small-files stat    1000 ops in 0.014s = 71522 ops/s
+russh   small-files read    1000 ops in 0.040s = 25284 ops/s
+russh   small-files delete  1000 ops in 0.060s = 16739 ops/s
+citadel small-files write   1000 ops in 0.093s = 10810 ops/s
+citadel small-files list    1002 entries in 0.376s
+citadel small-files stat    1000 ops in 0.030s = 32798 ops/s
+citadel small-files read    1000 ops in 0.077s = 13031 ops/s
+citadel small-files delete  1000 ops in 0.062s = 16190 ops/s
+── small files, concurrency 16, run 3 ──
+libssh  small-files write   1000 ops in 0.223s = 4479 ops/s
+libssh  small-files list    1000 entries in 0.308s
+libssh  small-files stat    1000 ops in 0.078s = 12820 ops/s
+libssh  small-files read    1000 ops in 0.225s = 4441 ops/s
+libssh  small-files delete  1000 ops in 0.120s = 8319 ops/s
+russh   small-files write   1000 ops in 0.092s = 10835 ops/s
+russh   small-files list    1002 entries in 0.489s
+russh   small-files stat    1000 ops in 0.017s = 57738 ops/s
+russh   small-files read    1000 ops in 0.043s = 23190 ops/s
+russh   small-files delete  1000 ops in 0.069s = 14458 ops/s
+citadel small-files write   1000 ops in 0.142s = 7044 ops/s
+citadel small-files list    1002 entries in 0.424s
+citadel small-files stat    1000 ops in 0.030s = 32855 ops/s
+citadel small-files read    1000 ops in 0.081s = 12328 ops/s
+citadel small-files delete  1000 ops in 0.079s = 12632 ops/s
