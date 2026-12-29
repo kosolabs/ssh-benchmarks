@@ -8,9 +8,10 @@ workloads through three of them:
 - [Citadel](https://github.com/orlandos-nl/Citadel) 0.12.1
 
 We wrote this to decide what [SSHadow](https://github.com/kosolabs/sshadow)
-should use, and picked russh, which became
-[swift-russh](https://github.com/kosolabs/swift-russh). We maintain both
-wrappers, so check our work: the raw output is in [results](results).
+should use. We picked russh, which became
+[swift-russh](https://github.com/kosolabs/swift-russh), and archived
+swift-libssh. Both wrappers are ours, so check our work: the raw output is in
+[results](results).
 
 ## Raspberry Pi 5 over gigabit Ethernet
 
